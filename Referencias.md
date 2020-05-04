@@ -1,2 +1,2 @@
-* [Ingeniería inversa RV901T y 5A-75B](https://github.com/q3k/chubby75)
-* []
+* [Ingeniería inversa](https://github.com/q3k/chubby75) placas RV901T y 5A-75B
+* [Glasgow: herramienta para depuración](https://github.com/GlasgowEmbedded/glasgow) Interfaces digitales como **JTAG**, **UART**, **SP**, **I2C**.
