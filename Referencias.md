@@ -1,2 +1,2 @@
-* [Ingeniería inversa](https://github.com/q3k/chubby75) placas RV901T y 5A-75B
+* [Ingeniería inversa](https://github.com/q3k/chubby75/tree/master/5a-75b) para placa ColorLight 5A-75B
 * [Glasgow: herramienta para depuración](https://github.com/GlasgowEmbedded/glasgow) Interfaces digitales como **JTAG**, **UART**, **SP**, **I2C**.
