@@ -22,6 +22,9 @@ Basta con seguir las [instrucciones del paso 1 de éste link](https://github.com
 ## 5. Construcción del Blink
 En [éste directorio](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/cl-5a-75e-project-example/blink) encontrará los archivos fuentes del blink, desde allí ejecute el comando `make all`; como resultado se generarán éstos dos archivos: **blink-flash.svf** y **blink.svf**
 
+* **blink.svf**: Archivo para programar en la RAM directamente 
+* **blink-flash.svf**: Archivo para programar en la flash de la FPGA
+
 ## 6. Subir archivos .svf
 
 Los archivos **.svf** son los que la fpga tomará para comportarse como deseamos 
