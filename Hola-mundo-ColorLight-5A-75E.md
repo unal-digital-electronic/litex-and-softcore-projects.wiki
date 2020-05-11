@@ -56,7 +56,7 @@ La programación desaparecerá despues de cada reinicio
 ```bash
 sh program.sh blink-flash.svf
 ```
-La programación permanente de la FPGA
+La programación será permanente en la FPGA
 
 ### Ejemplo de programación
 
