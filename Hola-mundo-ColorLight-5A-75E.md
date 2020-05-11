@@ -1,7 +1,8 @@
-# Ejecutar Blink en ColorLight 5A-75E
+# Pasos para construir y ejecutar el Blink en ColorLight 5A-75E
 
 En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de la colorlight 5A-75E V7.1.
 
+## 1. Conexiones entre FPGA y Omega2
 
 ![omega2+ pinout](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/Omega2.png)
 
@@ -9,18 +10,20 @@ En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de l
 
 ![5a-75e-jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/5A-75E.jpg)
 
-### Archivos a usar
+## 2. Instalación de las herramientas de síntesis para Lattice ECP5 
 
-* **program.sh** guión que contiene el procedimiento para habilitar los gpio de la omega2 para el jtag y ejecuta openocd con la configuración de la fpga
-* **ecp5-25f.cfg** configuración que usará openocd para programar la flash o la fpga directamente
-* **sysfsgpio-onion.cfg** configuración de los gpio usados para el jtag, éste archivo es llamado por ecp5-25f.cfg como una fuente
-* **blink.svf** síntesis del blink que será ejecutada en la fpga
+// TODO documentar ya sea para conda o por compilación de archivos fuentes
 
-## Requerimientos
+## 3. [Instalación de openocd en Omega2](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/openocd-tool/host/omega2/precompiled-openocd)
 
-* **OpenOCD** instalado en omega2 (En éste repositorio en el directorio **../omega-packs/** encontrará los precompilados de openocd para instalar en omega2)
-* **ssh server** en omega2 (Generalmente viene preinstalado en la omega2)
+## 4. Configuración de openocd para Omega 2
+Basta con seguir las [instrucciones del paso 1 de éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/openocd-tool/host/omega2/colorlight-5A-75E-openocd-config#1-subir-archivos-desde-el-pc-a-la-omega2)
 
+## 5. Construcción de Blink
+En [éste directorio](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/cl-5a-75e-project-example/blink) encontrará los archivos fuentes del blink, desde allí ejecute el comando `make all`
+el cual debe generar el resultado similar al siguiente:
+
+ 
 ## Pasos para ejecutar el blink
 
 ### 1. Subir archivos desde el PC a la omega2
