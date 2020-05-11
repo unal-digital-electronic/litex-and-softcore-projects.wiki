@@ -12,7 +12,7 @@ En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de l
 
 ## 2. Instalación de las herramientas de síntesis para Lattice ECP5 
 
-// TODO documentar ya sea para conda o por compilación de archivos fuentes
+// TODO documentar ya sea para conda o por compilación de archivos fuentes de las herramientas
 
 ## 3. [Instalación de openocd en Omega2](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/openocd-tool/host/omega2/precompiled-openocd)
 
