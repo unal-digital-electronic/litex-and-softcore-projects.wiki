@@ -49,7 +49,7 @@ sh program.sh blink.svf
 ```
 La programación desaparecerá despues de cada reinicio
 
-### 7.1 Programar en la RAM
+### 7.2 Programar en la FLASH
 
 ```bash
 sh program.sh blink-flash.svf
@@ -58,10 +58,6 @@ La programación permanente de la FPGA
 
 ### Ejemplo de programación
 
-```bash
-sh program.sh blink.svf
-```
-Ejemplo
 ```bash
 root@Omega-49E1:~# sh program.sh blink.svf 
 set gpiomux pwm0 -> gpio
