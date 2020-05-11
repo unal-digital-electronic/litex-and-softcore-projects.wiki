@@ -20,8 +20,7 @@ En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de l
 Basta con seguir las [instrucciones del paso 1 de éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/openocd-tool/host/omega2/colorlight-5A-75E-openocd-config#1-subir-archivos-desde-el-pc-a-la-omega2)
 
 ## 5. Construcción del Blink
-En [éste directorio](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/cl-5a-75e-project-example/blink) encontrará los archivos fuentes del blink, desde allí ejecute el comando `make all`
-el cual debe generar un resultado similar al siguiente:
+En [éste directorio](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/cl-5a-75e-project-example/blink) encontrará los archivos fuentes del blink, desde allí ejecute el comando `make all`; como resultado se generarán éstos dos archivos: **blink-flash.svf** y **blink.svf**
 
 ## 6. Subir archivos .svf
 
