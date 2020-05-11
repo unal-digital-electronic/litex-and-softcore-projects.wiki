@@ -95,3 +95,4 @@ root@Omega-49E1:~#
 
 [Configuración de interfaz jtag openocd para omega2](https://github.com/johnnycubides/onion-medialab/tree/master/sw/omega-packs/stm32f100)
 
+[Script de configuración para crear el .svf que se alamcena en la flash](https://github.com/NiklasFauth/colorlight-led-cube/blob/master/fpga/syn/bit_to_flash.py)
