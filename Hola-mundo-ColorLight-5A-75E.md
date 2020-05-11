@@ -2,9 +2,12 @@
 
 En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de la colorlight 5A-75E V7.1.
 
-![omega2+jtag](./img/omega2_jtag.jpg)
 
-![5a-75e-jtag](./img/5A-75E.jpg)
+![omega2+ pinout](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/Omega2.png)
+
+![omega2+jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/omega2_jtag.jpg)
+
+![5a-75e-jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/5A-75E.jpg)
 
 ### Archivos a usar
 
