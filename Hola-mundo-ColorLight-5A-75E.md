@@ -19,21 +19,20 @@ En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de l
 ## 4. Configuración de openocd para Omega 2
 Basta con seguir las [instrucciones del paso 1 de éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/openocd-tool/host/omega2/colorlight-5A-75E-openocd-config#1-subir-archivos-desde-el-pc-a-la-omega2)
 
-## 5. Construcción de Blink
+## 5. Construcción del Blink
 En [éste directorio](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/master/cl-5a-75e-project-example/blink) encontrará los archivos fuentes del blink, desde allí ejecute el comando `make all`
-el cual debe generar el resultado similar al siguiente:
+el cual debe generar un resultado similar al siguiente:
 
- 
-## Pasos para ejecutar el blink
+## 6. Subir archivos .svf
 
-### 1. Subir archivos desde el PC a la omega2
+Los archivos **.svf** son los que la fpga tomará para comportarse como deseamos 
 
 Debe conocer la dirección ip de la omega2 y ésta ser accesible desde su PC
 ```bash
-scp program.sh ecp5-25f.cfg blink.svf sysfsgpio-onion.cfg root@ip_de_omega2:/root/
+scp program.sh blink.svf blink-flash.svf root@ip_de_omega2:/root/
 ```
 
-### 2. Ejecutar blink
+## 7. Programar FPGA
 
 Hacer loggin por ssh a la omega2
 
@@ -41,7 +40,23 @@ Hacer loggin por ssh a la omega2
 ssh root@ip_de_omega2
 ```
 
-Programar fpga
+**Observación**: En cualquiera de los dos casos siguientes, después de ejecutar el comando deberá ver el led parpadeando
+
+### 7.1 Programar en la RAM
+
+```bash
+sh program.sh blink.svf
+```
+La programación desaparecerá despues de cada reinicio
+
+### 7.1 Programar en la RAM
+
+```bash
+sh program.sh blink-flash.svf
+```
+La programación permanente de la FPGA
+
+### Ejemplo de programación
 
 ```bash
 sh program.sh blink.svf
@@ -76,9 +91,6 @@ sh: write error: Invalid argument
 root@Omega-49E1:~#
 ```
 
-**Observación**: la programación será realizada directamente en la ram de la fpga,
-si se desea programar la flash revise el siguiente ejemplo: ... //TODO crear ejemplo y enlazar
-
 ## Referencias
 
 [Configuración openocd para ecp5-x](https://github.com/f32c/f32c/tree/master/rtl/proj/lattice/programmer/openocd/ulx3s)
@@ -86,3 +98,4 @@ si se desea programar la flash revise el siguiente ejemplo: ... //TODO crear eje
 [Fuentes verilog para el blink.svf usado](https://github.com/Martoni/MartoniColorlight/tree/master/simpleBlink)
 
 [Configuración de interfaz jtag openocd para omega2](https://github.com/johnnycubides/onion-medialab/tree/master/sw/omega-packs/stm32f100)
+
