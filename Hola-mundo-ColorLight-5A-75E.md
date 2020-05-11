@@ -31,7 +31,7 @@ Los archivos **.svf** son los que la fpga tomará para comportarse como deseamos
 
 Debe conocer la dirección ip de la omega2 y ésta ser accesible desde su PC
 ```bash
-scp program.sh blink.svf blink-flash.svf root@ip_de_omega2:/root/
+scp blink.svf blink-flash.svf root@ip_de_omega2:/root/
 ```
 
 ## 7. Programar FPGA
