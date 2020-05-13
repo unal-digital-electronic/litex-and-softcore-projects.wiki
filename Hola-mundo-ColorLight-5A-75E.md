@@ -6,9 +6,9 @@ En éste ejemplo se usará la omega2 para programar por jtag la fpga (ecp5) de l
 
 ![omega2+ pinout](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/Omega2.png)
 
-![omega2+jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/omega2_jtag.jpg)
+![omega2+jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/raw/master/openocd-tool/host/omega2/colorlight-5A-75E-openocd-config/img/omega2_jtag.jpg)
 
-![5a-75e-jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/cl-5a-75e-project-example/blink/img/5A-75E.jpg)
+![5a-75e-jtag](https://github.com/unal-digital-electronic/litex-and-softcore-projects/raw/master/openocd-tool/host/omega2/colorlight-5A-75E-openocd-config/img/5A-75E.jpg)
 
 ## 2. Instalación de las herramientas de síntesis para Lattice ECP5 
 
