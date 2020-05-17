@@ -120,4 +120,32 @@ Ahora la rama de cada uno está disponible para que todos puedan verla ú obtene
 Esto será útil cuando deseemos traer directorios o archivos especificos que han sido desarrollados por otras personas (ó nosotros mismos) en otras ramas a nuestra rama de trabajo.
 Por ejemplo, de la rama `dev-cl-5a-75e-examples` queremos traer a nuestra rama el directorio que contiene el último ejemplo subido (`litex-vexriscv-blink`).
 
--Continuee
+- Actualizar (ó ubicarse en el commit respectivo) la rama desde donde se desean traer ficheros o directorios:
+```
+$ git checkout dev-cl-5a-75e-examples
+Switched to branch 'dev-cl-5a-75e-examples'
+Your branch is up to date with 'origin/dev-cl-5a-75e-examples'.
+```
+En caso de no estar actualizada, haga un pull: `git pull <nombre-del-remoto> dev-cl-5a-75e-examples`
+
+- Ubique el fichero o directorio, en este caso la carpeta `cl-5a-75e-project-example/litex-vexriscv-blink/` y copie esa ruta. **Nota:** Trabaje desde la raiz de cada rama y no en subdirectorios.
+
+- Ubíquese en la rama de destino, en este caso la rama personal de trabajo:
+```
+$ git checkout <nombre-de-su-rama>
+Switched to branch 'nombre-de-su-rama'
+```
+- Utilice `git checkout <rama-origen> <path-completo-directorio>` para traer el directorio de la siguiente forma:
+```
+$ git checkout dev-cl-5a-75e-examples cl-5a-75e-project-example/litex-vexriscv-blink/     #Copiará ese directorio en la misma ruta pero en la nueva rama.
+$ git status
+On branch nelsont
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+	new file:   litex-vexriscv-blink/.gitignore
+        ...
+```
+- Ya tiene el nuevo directorio y este se encuentra en seguimiento automaticamente, finalmente haga un `commit` (y `push` si lo desea):
+```
+$ git commit -m "Ejemplo-Litex traido desde rama de ejemplos"
+```
