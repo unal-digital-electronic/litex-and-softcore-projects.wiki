@@ -115,3 +115,9 @@ To https://github.com/unal-digital-electronic/litex-and-softcore-projects.git
  * [new branch]      nelsont -> nelsont
 ```
 Ahora la rama de cada uno está disponible para que todos puedan verla ú obtenerla localmente.
+
+### Traer archivos de una rama a otra
+Esto será útil cuando deseemos traer directorios o archivos especificos que han sido desarrollados por otras personas (ó nosotros mismos) en otras ramas a nuestra rama de trabajo.
+Por ejemplo, de la rama `dev-cl-5a-75e-examples` queremos traer a nuestra rama el directorio que contiene el último ejemplo subido (`litex-vexriscv-blink`).
+
+-Continuee
