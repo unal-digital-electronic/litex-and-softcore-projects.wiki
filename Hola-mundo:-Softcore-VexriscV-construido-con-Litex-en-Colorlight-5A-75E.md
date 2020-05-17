@@ -1,0 +1,2 @@
+En éste ejemplo se encenderá el led de usuario de la placa Colorlight 5A-75E por medio de tokens enviados por el puerto serial; ledon y ledoff.
+El gateware (emulación del hardware) consta de un softcore (vexriscv) el cual es contruido con LiteX y sintetizado con las herramientas libres de yosis y nextpnr, mientras que el firmware + bios de LiteX es cross-compilado con el compilador de riscv.
