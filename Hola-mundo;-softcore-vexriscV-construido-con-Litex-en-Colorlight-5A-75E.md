@@ -1,4 +1,4 @@
-En éste ejemplo se encenderá el led de usuario de la placa Colorlight 5A-75E por medio de tokens enviados por el puerto serial; ledon y ledoff.
+En éste ejemplo se encenderá el led de usuario de la placa Colorlight 5A-75E como un led externo conectado al pin J1.3 por medio de tokens enviados por el puerto serial; **leds-on** y **leds-off**.
 
 ![Ejemplo](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/video/vexriscv-cl-5a-75e.gif)
 
