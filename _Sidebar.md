@@ -6,7 +6,7 @@ Presentación
 
 Herramientas
 
-* [Instalación de herramientas]()
+* [Instalación de herramientas](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Herramientas-para-FPGAs-Lattice)
 * [Instalación de LiteX]()
 
 Hola mundo
