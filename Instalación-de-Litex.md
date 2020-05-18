@@ -11,7 +11,8 @@ Se reitera que éste soporte esde prueba y por tanto está en desarrollo, para i
 de abajo.
 
 ### Instalación de Litex con soporte para Colorlight 5A-75E
-[![asciicast](https://asciinema.org/a/264786.svg)](https://asciinema.org/a/264786)
+
+[![asciicast](https://asciinema.org/a/331503.svg)](https://asciinema.org/a/331503)
 
 ## Referencias
 
