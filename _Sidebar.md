@@ -6,7 +6,7 @@ Presentación
 
 Herramientas
 
-* [Instalación de herramientas usando CONDA]()
+* [Instalación de herramientas]()
 * [Instalación de LiteX]()
 
 Hola mundo
