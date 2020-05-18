@@ -8,6 +8,12 @@ Tanto la imagen del gateware y de la bios son programados a la fpga, mientras qu
 
 A continuación se presentan los pasos para replicar éste ejemplo (Hola LiteX).
 
+// TODO
+
+https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink
+
+
+
 ## Referencias
 
 [trabucayre/litexOnColorlightLab004](https://github.com/trabucayre/litexOnColorlightLab004)
