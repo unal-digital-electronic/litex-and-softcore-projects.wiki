@@ -12,9 +12,7 @@ A continuación se presentan los pasos para replicar éste ejemplo (Hola LiteX).
 
 ## Hardware
 
-Para éste ejemplo se usó de la tarjeta Colorlight 5A-75E en la cual se extrajo el chip `74HC245` etiquetado como **u28** para facilitar la conexión de un adaptador USB-UART y poder dar ordenes al 
-
-En la tarjeta Colorlight 5A-75E se requiere hacer la modificación mostrada en la siguiente imagen, donde se extrae el circuito integrado `74HC245` etiquetado como **U28**; Es necesario retirarlo y crear los puentes mostrados allí ya que éste integrado tiene un selector de control sobre la dirección del flujo de los datos.
+Para éste ejemplo se usó la tarjeta Colorlight 5A-75E en la cual se extrajo el chip `74HC245` etiquetado como **u28** para lograr la conexión UART entre la placa y el PC; es necesario retirarlo y crear los puentes mostrados allí ya que éste integrado tiene un selector de control sobre la dirección del flujo de los datos.
 
 ![](https://raw.githubusercontent.com/unal-digital-electronic/litex-and-softcore-projects/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/img/cl-5a-75e-u28.jpg) 
 
