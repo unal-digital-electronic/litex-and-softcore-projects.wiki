@@ -27,7 +27,7 @@ de abajo.
 En el siguiente ejemplo de instalación se muestra la modificación planteada en el paso **3.**, también se plantea
 la descarga de los archivos fuente **solo** para los softcore **lm32**, **pico32** riscv y **vexriscv**.
 
-[![asciicast](https://asciinema.org/a/331503.svg)](https://asciinema.org/a/331503)
+[![asciicast](https://asciinema.org/a/331584.svg)](https://asciinema.org/a/331584)
 
 ## Referencias
 
