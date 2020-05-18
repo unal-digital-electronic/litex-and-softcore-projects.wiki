@@ -22,7 +22,7 @@ de abajo.
 ```
 
 4. Guarde los cambios en el archivo `ltex_setup.py` y de permisos de ejecución, ejemplo: `chmod +x litex_setup.py`
-5. Finalmente instale LiteX en su equipo: `./litex_setup.py init install`
+5. Finalmente instale LiteX en su equipo: `./litex_setup.py init install --user`
 
 En el siguiente ejemplo de instalación se muestra la modificación planteada en el paso **3.**, también se plantea
 la descarga de los archivos fuente **solo** para los softcore **lm32**, **pico32** riscv y **vexriscv**.
