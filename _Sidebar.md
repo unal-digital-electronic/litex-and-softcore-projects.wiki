@@ -6,7 +6,7 @@ Presentación
 
 Herramientas
 
-* [herramientas de síntesis para ecp5 usando CONDA]()
+* [Instalación de herramientas usando CONDA]()
 * [Instalación de LiteX]()
 
 Hola mundo
