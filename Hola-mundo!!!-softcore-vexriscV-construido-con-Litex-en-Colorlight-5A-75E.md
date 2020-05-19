@@ -14,6 +14,19 @@ Para éste ejemplo se usó la tarjeta Colorlight 5A-75E en la cual se extrajo el
 
 ![](https://raw.githubusercontent.com/unal-digital-electronic/litex-and-softcore-projects/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/img/cl-5a-75e-u28.jpg) 
 
+### Conexiones
+
+|Conector |Pin FPGA|Función|
+|:-------------:|:-------------:|:-----:|
+| J1.1 | F3 |TX|
+| J1.2 | F1 |RX|
+| J1.3 | G3 |LED externo|
+|LED en la placa| P11 |LED usuario|
+|Botón en la placa| M13 |Botón de reset|
+| J1.4 || GND |
+| J1.15 || GND |
+| J1.16 || GND |
+
 * Herramientas de desarrollo -> [Instalación de herramientas de desarrollo con conda](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Herramientas-para-FPGAs-Lattice)
 * LiteX con soporte para la board colorlight5a-75e -> [Como instalar LiteX con soporte a la board colorlight 5a-75e](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Instalaci%C3%B3n-de-Litex#litex-para-placa-colorlight-5a-75e)
 * Programador para FPGA Lattice -> [link]() // TODO se requiere relacionar la lista de prgramadores
