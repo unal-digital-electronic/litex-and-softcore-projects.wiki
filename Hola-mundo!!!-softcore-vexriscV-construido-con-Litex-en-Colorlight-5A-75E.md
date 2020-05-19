@@ -29,7 +29,7 @@ Para éste ejemplo se usó la tarjeta Colorlight 5A-75E en la cual se extrajo el
 
 ## Instalación de herramientas
 
-* **A tener en cuenta**: para que se comprenda de mejor manera como desarrollar los pasos **1.** y **2.** se recomienda desarrollar el ejemplo del **Hola mundo con colorlight5a-75e** que puede seguir en [éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo-ColorLight-5A-75E).
+* **A tener en cuenta**: para que se comprenda de mejor manera como desarrollar los pasos **1** y **2** se recomienda desarrollar el ejemplo del **Hola mundo con colorlight5a-75e** que puede seguir en [éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo-ColorLight-5A-75E).
 
 ### Pasos de instalación de herramientas
 
@@ -43,7 +43,7 @@ El demo es desarrollado con las fuentes que encontrará en [éste link](https://
 
 ### Pasos para la construcción del demo
 
-En éste diagrama se puede apreciar la relación de los elementos que se contruirán a partir de los comandos los cuales están numerados del **1.** hasta el **5.** a continuación serán descritos
+En éste diagrama se puede apreciar la relación de los elementos que se contruirán a partir de los comandos los cuales están numerados del **1** hasta el **5** a continuación serán descritos
 
 ![Explicación del ejemplo del blink con riscv ](https://raw.githubusercontent.com/unal-digital-electronic/litex-and-softcore-projects/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/img/litex-vexriscv-colorlight5a-75e.png)
 
