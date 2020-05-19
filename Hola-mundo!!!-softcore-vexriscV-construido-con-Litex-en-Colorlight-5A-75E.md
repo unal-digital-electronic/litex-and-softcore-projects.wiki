@@ -39,11 +39,12 @@ Para éste ejemplo se usó la tarjeta Colorlight 5A-75E en la cual se extrajo el
 
 ## Construcción del demo
 
-El demo es desarrollado con las fuentes que encontrará en [éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink). Descargue estos archivos fuentes a su equipo y ubíquese en el directorio `litex-vexriscv-blink` donde encontrará el *Makefile* responsable de la contrucción del demo.
+El demo es desarrollado con las fuentes que encontrará en [éste link](https://github.com/unal-digital-electronic/litex-and-softcore-projects/tree/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink) las cuales también encontrará [comprimidas acá en .zip](https://github.com/unal-digital-electronic/litex-and-softcore-projects/raw/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/litex-vexriscv-blink.zip) para que no sea necesario clonar el repositorio.
+Descargue estos archivos fuentes a su equipo y ubíquese al nivel donde encontrará el *Makefile* responsable de la construcción del demo.
 
 ### Pasos para la construcción del demo
 
-En éste diagrama se puede apreciar la relación de los elementos que se contruirán a partir de los comandos los cuales están numerados del **1** hasta el **5** a continuación serán descritos
+En éste diagrama se puede apreciar la relación de los elementos que se contruirán a partir de los comandos los cuales están numerados del **1** hasta el **5**.
 
 ![Explicación del ejemplo del blink con riscv ](https://raw.githubusercontent.com/unal-digital-electronic/litex-and-softcore-projects/dev-cl-5a-75e-examples/cl-5a-75e-project-example/litex-vexriscv-blink/img/litex-vexriscv-colorlight5a-75e.png)
 
