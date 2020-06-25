@@ -1,6 +1,6 @@
 # Programación de ColorLight 5A-75E con adaptador USB FT232
 
-![Introducción](./img/intro.png)
+![Introducción](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/img/intro.png)
 
 El adaptador USB-FT232 es usado generalmente como adapatdor USB a UART con niveles
 de tensión de 5V o 3.3V. En éste ejemplo se mostrará como usa éste adapatdor para
@@ -23,7 +23,7 @@ anteriormente mencionados, suficientes para probar el paso 3 en adelante.
 
 Tenga presenta la siguiente información para conectar la FPGA y el adapatdor FT232.
 
-![ft232cap](./img/FT232sch.png)
+![ft232cap](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/img/FT232sch.png)
 
 Etiquetas de los pines en los modos UART y JTAG
 
@@ -42,11 +42,11 @@ En la anterior tabla:
 
 * \**Señales que no serán usadas para configurar la FPGA 
 
-![ft232svg](./img/ft232photo.svg)
+![ft232svg](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/img/ft232photo.svg)
 
-![cl5a-75e](./img/5A-75E.jpg)
+![cl5a-75e](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/img/5A-75E.jpg)
 
-![ftdi232 cl5a75e](./img/ft232-cl5a-75e.jpg)
+![ftdi232 cl5a75e](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/img/ft232-cl5a-75e.jpg)
 
 
 ## Pasos
