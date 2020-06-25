@@ -12,11 +12,11 @@ programar la FPGA usando el protocolo JTAG.
 * Cable USB
 * ColorLight 5A 75E
 * Archivos fuentes de  [openocd](https://sourceforge.net/projects/openocd/)
-* Archivo de [configuración de FPGA](./blink.svf) para hacer el blink en la FPGA.
-* Script de programación [program.sh](./program.sh)
-* Archivo de [configuración para el ftdi232](./ft232r.cfg)
+* Archivo de [configuración de FPGA](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/blink.svf) para hacer el blink en la FPGA.
+* Script de programación [program.sh](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/program.sh)
+* Archivo de [configuración para el ftdi232](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/ft232r.cfg)
 
-**Nota**: En el siguiente [archivo .zip](./blink-example-ft232.zip) encontrará los archivos
+**Nota**: En el siguiente [archivo .zip](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/master/openocd-tool/host/ft232r/colorlight-5A-75E-openocd-config/blink-example-ft232.zip) encontrará los archivos
 anteriormente mencionados, suficientes para probar el paso 3 en adelante.
 
 ## Conexiones
