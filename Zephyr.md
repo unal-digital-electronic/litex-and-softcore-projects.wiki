@@ -2,9 +2,11 @@
 
 [Proceso de Instalación de Zephyr](https://docs.zephyrproject.org/latest/getting_started/index.html#getting-started-guide)
 
+[Guía para dar soporte a nuevas boards](https://docs.zephyrproject.org/latest/guides/porting/board_porting.html)
+
 ## 1. Configuración de variables de entorno
 
-Las variables de entorno se configuran el shell(terminal) de nuestro GNU/Linux y pueden ser vistas con el comando `printenv`
+Las variables de entorno se configuran en el shell(terminal) de nuestro GNU/Linux y pueden ser vistas con el comando `printenv`
 
 |var|Uso|
 |---|---|
@@ -15,9 +17,9 @@ Las variables de entorno se configuran el shell(terminal) de nuestro GNU/Linux y
 
 ### 1.1 Ejemplos de configuración de variables de entorno
 
-**Nota 1**: Usando una configuración similar a la de los siguientes ejemplos su proyecto (sus archivos fuentes) puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
+**Nota 1**: Usando una configuración similar a la de los siguientes ejemplos, tu proyecto (los archivos fuentes) puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
 
-**Nota 2**: En realidad para iniciar zephyr puede omitir estas configuraciones, pero al ir avanzando se hace necesario conocerlas para poder ajustar las herramientas a nuestras necesidades.
+**Nota 2**: En realidad para iniciar zephyr puedes omitir estas configuraciones, pero al ir avanzando se hace necesario conocerlas para poder ajustar las herramientas a nuestras requermientos.
 
 #### 1.1.1 Ejemplo de configuración usando el SDK de Zephyr
 
@@ -37,13 +39,13 @@ export ZEPHYR_TOOLCHAIN_VARIANT=cross-compile
 export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-elf-
 export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-unknown-elf-
 ```
-**Nota**: con la anterior configuración, su proyecto puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
+**Nota**: con la anterior configuración, tu proyecto puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
 
 ## 2. Configuración de aplicación Zephyr y compilación
 
 Nos referimos en éste punto al proceso de configurar los archivos fuentes para una plataforma (board) y a la generación del zephyr.bin.
 
-Cuando tenemos nuestros archivos fuentes de proyecto, debemos indicarle la configuración de cross-compilación según nuestra **BOARD**.
+Cuando tenemos nuestros archivos fuentes del proyecto, debemos indicarle la configuración de cross-compilación según nuestra **BOARD**.
 Para ello tendremos algunas posibilidades que hemos explorado y explicaremos a continuación:
 
 Supongamos que nos encontramos en el proyecto de ejemplo hello_word y queremos compilar para litex_vexriscv:
