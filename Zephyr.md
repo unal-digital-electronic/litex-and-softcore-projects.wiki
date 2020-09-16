@@ -13,11 +13,19 @@
 
 ### 1.1 Ejemplos de configuración de variables de entorno
 
-**Nota**: El cross-comnpilador debe estar instalado en el equipo y debe concerse la ruta
+**Nota 1**: Usando una configuración similar a la de los siguientes ejemplos su proyecto (sus archivos fuentes) puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
 
-#### 1.1.1 Ejemplo de configuración donde se usa un cross-compilador externo para riscv32
+**Nota 2**: En realidad para iniciar zephyr puede omitir estas configuraciones, pero al ir avanzando se hace necesario conocerlas para poder ajustar las herramientas a nuestras necesidades.
 
-**Nota 2**: Usando una configuración similar a la de los siguientes ejemplos, su proyecto (sus archivos fuentes) puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
+#### 1.1.1 Ejemplo de configuración usando el SDK de Zephyr
+
+export ZEPHYR_BASE=~/zephyrproject/zephyr
+export ZEPHYR_TOOLCHAIN_VARIANT=zephyr
+export ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-0.11.3
+
+#### 1.1.2 Ejemplo de configuración donde se usa un cross-compilador externo para riscv32
+
+**Nota**: El cross-compilador debe estar instalado en el equipo y debe concerse la ruta
 
 ```bash
 export ZEPHYR_BASE=~/zephyrproject/zephyr
