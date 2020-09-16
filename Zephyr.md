@@ -39,10 +39,41 @@ export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-unknown-elf-
 ```
 **Nota**: con la anterior configuración, su proyecto puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
 
-## 2. Confiuración de aplicación Zephyr y compilación
+## 2. Configuración de aplicación Zephyr y compilación
 
 Nos referimos en éste punto al proceso de configurar los archivos fuentes para una plataforma (board) y a la generación del zephyr.bin.
 
 Cuando tenemos nuestros archivos fuentes de proyecto, debemos indicarle la configuración de cross-compilación según nuestra **BOARD**.
-Para ello tendremos dos posibilidades que hemos explorado y explicaremos a continuación
+Para ello tendremos algunas posibilidades que hemos explorado y explicaremos a continuación:
 
+Supongamos que nos encontramos en el proyecto de ejemplo hello_word y queremos compilar para litex_vexriscv:
+
+```bash
+cd hello_world/
+tree .
+.
+├── CMakeLists.txt
+├── prj.conf
+├── README.rst
+├── sample.yaml
+└── src
+    └── main.c
+
+1 directory, 5 files
+```
+Podríamos pensar en usar alguna de las siguientes variantes para configurar y para compilar:
+
+| # variante |Comando|Observación|
+|:---:|---|---|
+|1| west build -b litex_vexriscv ./|Configuración y compiación de zephyr.bin|
+|2| cmake -B build -DBOARD=litex_vexriscv ./|Configuración de proyecto, la compilación se hará a través del comando **make**|
+|3| cmake -B build -GNinja -DBOARD=litex_vexriscv ./|Configuración de proyecto seg, la compilación se puede hacer a través de **ninja**
+
+* Si usas la *variante 1* zephyrproject hará todo el trabajo, y bastará con subir el zephyr.bin a la plataforma por el método que ya conozcas.
+* Si usas la *variante 2* debes entrar al directorio build/ recién creado y usar el comando make; esta opción te permite observar más * detalles, como por ejemplo ver la configuración que estás usando a través del comando `make menuconfig`
+* Si usas la *variante 3* deberás entrar el directorio construido build/ y desde allí podrás usar el comando `ninja`. Hay más opciones para el comando ninja como por ejemplo: `ninja clean`, `ninja run`.
+
+**Observaciones finales**
+
+* Cuando configuramos nuestro proyecto para una board, si el proceso falla, elimina el directorio build creado, haz los ajustes e intena de nuevo; para remover el directorio y su contenido puedes usar el siguiente comando `rm -r build/`
+* Zephyr usa ccache para mantener una copia inmediata de las compilaciones realizadas con el fin de que en cada proceso de compilación no deba hacer todo desde cero.
