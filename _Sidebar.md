@@ -18,7 +18,7 @@ Hola LiteX
 
 O.S.
 
-* [Zephyr]()
+* [Zephyr](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr)
 
 Referencias
 
