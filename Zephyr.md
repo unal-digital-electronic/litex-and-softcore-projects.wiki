@@ -36,7 +36,6 @@ export ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-0.11.3
 ```bash
 export ZEPHYR_BASE=~/zephyrproject/zephyr
 export ZEPHYR_TOOLCHAIN_VARIANT=cross-compile
-export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-elf-
 export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-unknown-elf-
 ```
 **Nota**: con la anterior configuración, tu proyecto puede estar ubicado por fuera del `.../zephyrproject/zephyr/` y aún así podrá ser compilado.
