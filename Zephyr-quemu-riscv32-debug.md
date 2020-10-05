@@ -51,6 +51,10 @@ cmake -B build -GNinja -DBOARD=qemu_riscv32 samples/synchronization/
 cd build/
 ninja
 ```
+Sin importar cuál proceso de comandos uses tu resultado deberá ser similar al presentado en la siguiente imagen:
+
+![salida compilada](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/salida-compilar-zephyr-quemu-riscv32.png)
+
 ## Lanzar la emulación con Qemu-Riscv32
 
 En éste proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. Para tal fin abra otra terminal y ubícate en el siguiente directorio del proyecto:
@@ -78,7 +82,7 @@ Recuerda también que podrás hacer uso de éste comando para la misma operació
 make debugserver
 ```
 
-[salida con el comando make debugserver]()
+![salida con el comando make debugserver](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/make-debug-server-quemu-riscv32.png)
 
 ## Depuración con GDB
 
