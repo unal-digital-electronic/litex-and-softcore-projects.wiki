@@ -48,7 +48,9 @@ cmake -B build -GNinja -DBOARD=qemu_riscv32 samples/synchronization/
 cd build/
 ninja
 ```
-## GDB-Quemu Riscv32
+## Lanzando la emulación con Qemu-Riscv32
+
+## Depuración con GDB
 
 ### DDD
 
