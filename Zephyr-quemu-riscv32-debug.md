@@ -95,6 +95,8 @@ El gdb a usar es el dado en el sdk de zephyr, sin embargo, para aprovechar las c
 
 ### DDD
 
+![ddd debugger](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/ddd-riscv32.png)
+
 Abre una terminal y ubícate en el siguiente directorio:
 
 ```bash
@@ -111,6 +113,8 @@ ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gd
 ```
 
 ### gdbgui
+
+![gdbgui debugger](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/gdbgui-riscv32.png)
 
 ```bash
 cd ~/zephyrproject/zephyr/build/zephyr
