@@ -27,7 +27,7 @@ cd ~/zephyrproject/zephyr
 └── tests
 ```
 ```bash
-arch/  boards/  build/  cmake/  CMakeFiles/  doc/  drivers/  dts/  include/  kernel/  lib/  misc/  modules/  samples/  scripts/  share/  soc/  subsys/  tests/
+west build -p auto -b qemu_riscv32 samples/synchronization/
 ```
 
 ## GDB-Quemu Riscv32
