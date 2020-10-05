@@ -37,7 +37,7 @@ Para crear el ejecutable, lanza el siguiente comando en la terminal el cual desa
 ```bash
 west build -p auto -b qemu_riscv32 samples/synchronization/
 ```
-El anterior comando también puede ser sustituido el siguiente comando:
+El anterior comando también puede ser sustituido por el siguiente comando:
 
 ```bash
 cmake -B build -DBOARD=qemu_riscv32 samples/synchronization/
@@ -51,7 +51,9 @@ cmake -B build -GNinja -DBOARD=qemu_riscv32 samples/synchronization/
 cd build/
 ninja
 ```
-## Lanzando la emulación con Qemu-Riscv32
+## Lanzar la emulación con Qemu-Riscv32
+
+En éste proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. 
 
 ```bash
 cd ~/zephyrproject/zephyr/build
