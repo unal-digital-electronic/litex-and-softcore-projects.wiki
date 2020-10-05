@@ -120,3 +120,4 @@ gdbgui --gdb ~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb-n
 
 
 
+
