@@ -29,7 +29,7 @@ Allí encontrará los siguientes directorios:
 ├── subsys
 └── tests
 ```
-Ahore observemos la siguiente imagen; en ella se puede apreciar el proceso para crear el ejectuable .elf y el .bin el cual es almacenado en una memoria no volátil.
+Ahore observemos la siguiente imagen; en ella se puede apreciar el proceso para crear el ejectuable .elf.
 
 ![proceso de compilacion](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/zephyr-riscv-compile-elf.png)
 
