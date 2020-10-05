@@ -98,7 +98,8 @@ Y allí ejecuta el siguiente comando para hacer uso de **ddd**:
 ```bash
 ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb -ex 'target remote localhost:1234' ./zephyr.elf"
 ```
-Sin python:
+
+Si tienes problemas con dependencias de python, puedes probar el siguiente comando:
 ```bash
 ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb-no-py -ex 'target remote localhost:1234' ./zephyr.elf"
 ```
@@ -112,7 +113,7 @@ Y allí ejecuta el siguiente comando para hacer uso de **gdbgui**:
 ```bash
 gdbgui --gdb ~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb --gdb-args='-ex "target remote localhost:1234" ./zephyr.elf'
 ```
-Sin python:
+Si tienes problemas con dependencias de python, puedes probar el siguiente comando:
 ```bash
 gdbgui --gdb ~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb-no-py --gdb-args='-ex "target remote localhost:1234" ./zephyr.elf'
 ```
