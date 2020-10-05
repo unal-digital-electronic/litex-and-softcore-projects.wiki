@@ -9,7 +9,6 @@ cd ~/zephyrproject/zephyr
 .
 ├── arch
 ├── boards
-├── build
 ├── cmake
 ├── CMakeFiles
 ├── doc
@@ -26,6 +25,9 @@ cd ~/zephyrproject/zephyr
 ├── soc
 ├── subsys
 └── tests
+```
+```bash
+arch/  boards/  build/  cmake/  CMakeFiles/  doc/  drivers/  dts/  include/  kernel/  lib/  misc/  modules/  samples/  scripts/  share/  soc/  subsys/  tests/
 ```
 
 ## GDB-Quemu Riscv32
