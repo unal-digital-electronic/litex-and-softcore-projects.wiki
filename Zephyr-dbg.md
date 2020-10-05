@@ -4,6 +4,30 @@
 
 ![proceso de compilacion](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/zephyr-riscv-compile.png)
 
+```bash
+cd ~/zephyrproject/zephyr
+.
+├── arch
+├── boards
+├── build
+├── cmake
+├── CMakeFiles
+├── doc
+├── drivers
+├── dts
+├── include
+├── kernel
+├── lib
+├── misc
+├── modules
+├── samples
+├── scripts
+├── share
+├── soc
+├── subsys
+└── tests
+```
+
 ## GDB-Quemu Riscv32
 
 ### DDD
