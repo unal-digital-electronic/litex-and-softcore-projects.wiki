@@ -34,6 +34,14 @@ Para crear el ejecutable, lanza el siguiente comando en la terminal el cual desa
 ```bash
 west build -p auto -b qemu_riscv32 samples/synchronization/
 ```
+El anterior comando también puede ser sustituido por el los siguientes comandos:
+
+```bash
+cmake -B build -DBOARD=qemu_riscv32
+cd build/
+make
+```
+
 El anterior comando configura las herramientas y construye el ejecutable listo para llevar a la máquina objetivo.
 
 ## GDB-Quemu Riscv32
