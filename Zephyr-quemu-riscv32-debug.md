@@ -53,7 +53,7 @@ ninja
 ```
 ## Lanzar la emulación con Qemu-Riscv32
 
-En éste proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. 
+En éste proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. Para tal fin abra otra terminal y ubícate en el siguiente directorio del proyecto:
 
 ```bash
 cd ~/zephyrproject/zephyr/build
@@ -67,14 +67,18 @@ Allí encontrará los siguientes directorios:
 ├── modules
 └── zephyr
 ```
-
+Finalmente ejecute el siguiente comando para lazar la emulación y el servicio para depuración:
 ```bash
 ninja debugserver
 ```
+[salida con el comando ninja debugserver]()
 
+Recuerda también que podrás hacer uso de éste comando para la misma operación:
 ```bash
 make debugserver
 ```
+
+[salida con el comando make debugserver]()
 
 ## Depuración con GDB
 
