@@ -42,6 +42,14 @@ cd build/
 make
 ```
 
+O también por:
+```bash
+cmake -B build -GNinja -DBOARD=qemu_riscv32
+cd build/
+ninja
+```
+
+
 El anterior comando configura las herramientas y construye el ejecutable listo para llevar a la máquina objetivo.
 
 ## GDB-Quemu Riscv32
