@@ -50,6 +50,17 @@ ninja
 ```
 ## Lanzando la emulación con Qemu-Riscv32
 
+```bash
+cd ~/zephyrproject/zephyr/build
+.
+├── app
+├── CMakeFiles
+├── Kconfig
+├── modules
+└── zephyr
+
+```
+
 ## Depuración con GDB
 
 ### DDD
