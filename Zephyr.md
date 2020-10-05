@@ -74,6 +74,8 @@ Podríamos pensar en usar alguna de las siguientes variantes para configurar y p
 * Si usas la *variante 2* debes entrar al directorio build/ recién creado y usar el comando make; esta opción te permite observar más * detalles, como por ejemplo ver la configuración que estás usando a través del comando `make menuconfig`
 * Si usas la *variante 3* deberás entrar el directorio construido build/ y desde allí podrás usar el comando `ninja`. Hay más opciones para el comando ninja como por ejemplo: `ninja clean`, `ninja run`.
 
+Ejemplo
+
 **Observaciones finales**
 
 * Cuando configuramos nuestro proyecto para una board, si el proceso falla, elimina el directorio build creado, haz los ajustes e intena de nuevo; para remover el directorio y su contenido puedes usar el siguiente comando `rm -r build/`
