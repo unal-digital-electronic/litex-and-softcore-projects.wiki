@@ -84,8 +84,8 @@ make debugserver
 
 El gdb a usar es el dado en el sdk de zephyr, sin embargo, para aprovechar las características de gdb haremos uso de alguno de los siguientes programas que nos servirán de interfaz gráfica.
 
-* **DDD** `sudo apt-get install -y ddd`
-* **gdbgui** `pip install gdbgui`
+* **[DDD](https://www.gnu.org/software/ddd/)**, instalación: `apt-get install -y ddd`
+* **[gdbgui](https://www.gdbgui.com/installation/)**, instalación: `pip install gdbgui`
 
 ### DDD
 
