@@ -37,14 +37,14 @@ west build -p auto -b qemu_riscv32 samples/synchronization/
 El anterior comando también puede ser sustituido por el los siguientes comandos:
 
 ```bash
-cmake -B build -DBOARD=qemu_riscv32
+cmake -B build -DBOARD=qemu_riscv32 samples/synchronization/
 cd build/
 make
 ```
 
 O también por:
 ```bash
-cmake -B build -GNinja -DBOARD=qemu_riscv32
+cmake -B build -GNinja -DBOARD=qemu_riscv32 samples/synchronization/
 cd build/
 ninja
 ```
