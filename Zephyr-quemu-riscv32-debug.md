@@ -55,9 +55,9 @@ Sin importar cuál proceso de comandos uses tu resultado deberá ser similar al 
 
 ![salida compilada](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/salida-compilar-zephyr-quemu-riscv32.png)
 
-## Lanzar la emulación con Qemu-Riscv32
+## Lanzar la emulación con Qemu-Riscv32 y debug server
 
-En éste proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. Para tal fin abra otra terminal y ubícate en el siguiente directorio del proyecto:
+En este proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. Para tal fin abra otra terminal y ubícate en el siguiente directorio del proyecto:
 
 ```bash
 cd ~/zephyrproject/zephyr/build
