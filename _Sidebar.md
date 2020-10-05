@@ -16,7 +16,7 @@ Hola LiteX
 
 * [Colorlight 5A-75E vexriscV blink](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo!!!-softcore-vexriscV-construido-con-Litex-en-Colorlight-5A-75E)
 
-O.S.
+Zephyr O.S.
 
 * [Zephyr](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr)
 * [Zephyr-gdb](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr-dbg)
