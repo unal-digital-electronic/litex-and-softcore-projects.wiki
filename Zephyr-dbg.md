@@ -1,4 +1,4 @@
-# Depurar proyectos zephyr
+# Depurar con Qemu-Riscv32 y GDB
 
 ## Compilar para Riscv32
 
@@ -11,7 +11,7 @@
 ```bash
 ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb -ex 'target remote localhost:1234' ./zephyr/zephyr.elf"
 ```
-
+Sin python:
 ```bash
 ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb-no-py -ex 'target remote localhost:1234' ./zephyr/zephyr.elf"
 ```
