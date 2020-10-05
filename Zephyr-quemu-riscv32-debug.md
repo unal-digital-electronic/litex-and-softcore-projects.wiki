@@ -82,7 +82,7 @@ make debugserver
 
 ## Depuración con GDB
 
-El gdb a usar es el dado en el sdk de zephyr, sin embargo, para aprovechar las características de gdb haremos uso de alguno de los siguientes programas que nos servirán de interfaz gráfica.
+El gdb a usar es el dado en el sdk de zephyr, sin embargo, para aprovechar las características de gdb haremos **uso de alguno de los siguientes programas** que nos servirán de interfaz gráfica.
 
 * **[DDD](https://www.gnu.org/software/ddd/)**, instalación: `apt-get install -y ddd`
 * **[gdbgui](https://www.gdbgui.com/installation/)**, instalación: `pip install gdbgui`
