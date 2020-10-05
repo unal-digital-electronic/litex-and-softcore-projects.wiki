@@ -94,7 +94,7 @@ Abre una terminal y ubícate en el siguiente directorio:
 ```bash
 cd ~/zephyrproject/zephyr/build/zephyr
 ```
-
+Y allí ejecuta el siguiente comando para hacer uso de **ddd**:
 ```bash
 ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb -ex 'target remote localhost:1234' ./zephyr.elf"
 ```
@@ -105,6 +105,10 @@ ddd --debugger "~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gd
 
 ### gdbgui
 
+```bash
+cd ~/zephyrproject/zephyr/build/zephyr
+```
+Y allí ejecuta el siguiente comando para hacer uso de **gdbgui**:
 ```bash
 gdbgui --gdb ~/zephyr-sdk-0.11.3/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb --gdb-args='-ex "target remote localhost:1234" ./zephyr.elf'
 ```
