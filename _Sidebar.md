@@ -19,7 +19,7 @@ Hola LiteX
 Zephyr O.S.
 
 * [Configuación y compilación](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr)
-* [GDB Quemu Riscv32](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr-dbg)
+* [Qemu-Riscv32 y Debugger](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr-dbg)
 
 Referencias
 
