@@ -30,10 +30,11 @@ Ahore observemos la siguiente imagen; en ella se puede apreciar el proceso para 
 
 ![proceso de compilacion](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/zephyr-riscv-compile.png)
 
-Para crear el ejecutable, ejecute el siguiente comando, el cual desarrollará los procesos numerados desde el 1 hast a el 4.
+Para crear el ejecutable, lanza el siguiente comando en la terminal el cual desarrollará los procesos numerados desde el 1 hasta el 4.
 ```bash
 west build -p auto -b qemu_riscv32 samples/synchronization/
 ```
+El anterior comando configura las herramientas y construye el ejecutable listo para llevar a la máquina objetivo.
 
 ## GDB-Quemu Riscv32
 
