@@ -18,8 +18,8 @@ Hola LiteX
 
 Zephyr O.S.
 
-* [Zephyr configuación y compilación](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr)
-* [Zephyr-gdb](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr-dbg)
+* [Configuación y compilación](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr)
+* [GDB Quemu Riscv32](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Zephyr-dbg)
 
 Referencias
 
