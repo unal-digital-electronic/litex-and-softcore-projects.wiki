@@ -57,6 +57,8 @@ Sin importar cuál proceso de comandos uses tu resultado deberá ser similar al 
 
 ## Lanzar la emulación con Qemu-Riscv32 y debug server
 
+![lanzar emulación con qemu y debug server](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/qemu-dbgserver.png)
+
 En este proceso se inicia la emulación para la arquitectura de riscv32 y además, se abre un servidor de depuración en puerto TCP localhos:1234; ésto permitira hacer uso de gdb para monitorear el flujo de nuestro programa. Para tal fin abra otra terminal y ubícate en el siguiente directorio del proyecto:
 
 ```bash
