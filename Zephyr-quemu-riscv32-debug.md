@@ -6,6 +6,9 @@ En el projecto de zephyr existen varios ejemplos; para nuestro interés compilar
 
 ```bash
 cd ~/zephyrproject/zephyr
+```
+Allí encontrará los siguientes directorios:
+```bash
 .
 ├── arch
 ├── boards
@@ -52,13 +55,23 @@ ninja
 
 ```bash
 cd ~/zephyrproject/zephyr/build
+```
+Allí encontrará los siguientes directorios:
+```bash
 .
 ├── app
 ├── CMakeFiles
 ├── Kconfig
 ├── modules
 └── zephyr
+```
 
+```bash
+ninja debugserver
+```
+
+```bash
+make debugserver
 ```
 
 ## Depuración con GDB
