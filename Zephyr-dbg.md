@@ -1,5 +1,9 @@
 # Depurar proyectos zephyr
 
+## Compilar para Riscv32
+
+![proceso de compilacion](https://github.com/unal-digital-electronic/litex-and-softcore-projects/blob/dev-tools/synthesis-compilation-and-programming-tools/zephyr/docs/zephyr-compile/zephyr-riscv-compile.png)
+
 ## GDB-Quemu Riscv32
 
 ### DDD
