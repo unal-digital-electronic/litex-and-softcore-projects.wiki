@@ -42,7 +42,7 @@ export CROSS_COMPILE=~/miniconda3/envs/fpga/bin/riscv32-unknown-elf-
 
 ## 2. Configuración de aplicación Zephyr y compilación
 
-Nos referimos en éste punto al proceso de configurar los archivos fuentes para una plataforma (board) y a la generación del zephyr.bin.
+Nos referimos en éste punto al proceso de configurar los archivos fuentes para una plataforma (board) y a la generación de zephyr.elf y zephyr.bin.
 
 Cuando tenemos nuestros archivos fuentes del proyecto, debemos indicarle la configuración de cross-compilación según nuestra **BOARD**.
 Para ello tendremos algunas posibilidades que hemos explorado y explicaremos a continuación:
