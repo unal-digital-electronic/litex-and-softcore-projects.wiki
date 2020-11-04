@@ -29,6 +29,12 @@ la descarga de los archivos fuente **solo** para los softcore **lm32**, **pico32
 
 [![asciicast](https://asciinema.org/a/331584.svg)](https://asciinema.org/a/331584)
 
+### Actualizar LiTeX
+
+```bash
+./litex_setup.py update
+```
+
 ## Referencias
 
 [enjoy-digital/litex](https://github.com/enjoy-digital/litex)
