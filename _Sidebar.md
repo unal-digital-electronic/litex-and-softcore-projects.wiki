@@ -7,7 +7,7 @@ Herramientas
 * [Instalación de herramientas de síntesis, compilación y otras utilidades ](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Herramientas-para-FPGAs-Lattice)
 * [Instalación de LiteX](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Instalaci%C3%B3n-de-Litex)
 
-Hola mundo
+Hola mundo (blink)
 
 * [Colorlight 5A-75E y Omega2+](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo-ColorLight-5A-75E)
 * [Colorlight 5A-75E y FT232R](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo-ColorLight-5A-75E-y-FT232R)
