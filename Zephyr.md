@@ -31,7 +31,7 @@ export ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-0.11.3
 
 #### 1.1.2 Ejemplo de configuración donde se usa un cross-compilador externo para riscv32
 
-**Nota**: El cross-compilador debe estar instalado en el equipo y debe concerse la ruta
+**Nota**: El cross-compilador debe estar instalado en el equipo y debes conocer la ruta
 
 ```bash
 export ZEPHYR_BASE=~/zephyrproject/zephyr
@@ -79,4 +79,4 @@ Ejemplo
 **Observaciones finales**
 
 * Cuando configuramos nuestro proyecto para una board, si el proceso falla, elimina el directorio build creado, haz los ajustes e intena de nuevo; para remover el directorio y su contenido puedes usar el siguiente comando `rm -r build/`
-* Zephyr usa ccache para mantener una copia inmediata de las compilaciones realizadas con el fin de que en cada proceso de compilación no deba hacer todo desde cero.
+* Zephyr usa ccache para mantener una copia inmediata de las compilaciones realizadas con el fin de que en cada proceso de compilación no deba hacer todo desde cero, podrás encontrar el caché en `~/.cache/zephyr/`.
