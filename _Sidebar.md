@@ -14,7 +14,7 @@ Hola mundo
 
 LiteX
 
-* [Hola LiteX en placa CL 5A-75E](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo!!!-softcore-vexriscV-construido-con-Litex-en-Colorlight-5A-75E)
+* [Hola LiteX en CL 5A-75E](https://github.com/unal-digital-electronic/litex-and-softcore-projects/wiki/Hola-mundo!!!-softcore-vexriscV-construido-con-Litex-en-Colorlight-5A-75E)
 
 Zephyr O.S.
 
